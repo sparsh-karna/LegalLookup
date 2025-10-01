@@ -1,0 +1,125 @@
+/* General page styling */
+.detail-page {
+  font-family: Arial, sans-serif;
+  background-color: #e9e1d0;
+  padding: 50px;
+  margin-top: 50px;
+  color: #3a2a1d;
+}
+
+/* Header styling */
+h1 {
+  color: #8b4513;
+  margin-top: 70px;
+  margin-bottom: 20px;
+  font-size: 24pt;
+  text-align: left;
+  padding-left: 100px;
+  font-family: 'League Spartan';
+}
+
+h2 {
+  color: #8b4513;
+  font-size: 20px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+/* Error message */
+.error-message {
+  color: #d8000c;
+  background-color: #ffd2d2;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* Cases list styling */
+.cases-list ul {
+  list-style-type: none;
+  padding-left: 100px;
+  padding-right: 230px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-column-gap: 200px;
+  grid-row-gap: 30px;
+}
+.case-list h2 {
+  color: black;
+  text-align: left;
+  padding-left: 150px;
+  font-size: 26pt;
+}
+.case-item1 {
+  background-color: #dbc7b9;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 130%;
+}
+
+.case-title {
+  text-decoration: none;
+  color: #8b4513;
+}
+
+.case-title h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: black;
+  text-decoration: underline;
+}
+
+.case-item1 p {
+  font-size: 8.7pt;
+  margin-bottom: 15px;
+  font-family: "Raleway";
+  color: #000000;
+}
+
+/* Case actions styling */
+.case-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.action-link, .action-button {
+  background-color: transparent;
+  border: none;
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center; /* Align icons with text */
+}
+
+.action-link:hover, .action-button:hover {
+  background-color: rgba(139, 69, 19, 0.1);
+  border-radius: 5px;
+}
+
+.save-button {
+  color: black;
+}
+
+/* Display icons */
+.action-link img, .action-button img {
+  margin-top: 5px;
+  width: 16px; /* Adjust size as needed */
+  height: 20px; /* Adjust size as needed */
+  margin-left: 10px; /* Space between icon and text */
+  vertical-align: middle; /* Align icon with text vertically */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cases-list ul {
+      grid-template-columns: 1fr;
+  }
+}

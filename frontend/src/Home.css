@@ -1,0 +1,107 @@
+/* .app {
+    text-align: center;
+    background-image: url('./Screenshot_3-9-2024_20309_www.lumosity.com.jpeg');
+    background-size: contain;
+    background-position: center;
+    min-height: 100vh;
+    color: white;
+  } */
+  .logo-img img{
+    height:200px;
+    /* padding-left: 160px ; */
+    padding-top: 40px;
+    padding: auto;
+    border-radius: 10px;
+    position: absolute;
+  }
+  .logo{
+    padding-right: 500px;
+    padding-top: 100px;
+}
+
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+  }
+  
+  .logo h1 {
+    font-size: 2rem;
+     color: rgb(243, 210, 95);
+    
+  }
+  
+  
+  .auth-buttons a, .auth-buttons .link {
+    margin: 0 5px;
+    padding: 5pxpx 20px;
+    /* border: 2px solid #f9c200; */
+    /* border-radius: 5px; */
+    text-decoration: none;
+    color: #f9c200;
+    display: inline-block;
+  }
+  
+  .auth-buttons a:hover, .auth-buttons .link:hover {
+    background-color: #f9c200;
+    color: #0e1b34;
+  }
+  
+  
+  
+  
+  .search-box {
+    width: 50%;
+    padding: 20px;
+    border: solid;
+    border-radius: 10px;
+  }
+  
+  .search-button {
+    margin-left: 15px;
+    padding: 11px 20px;
+    background-color: #f9c200;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+;
+  }
+  
+  .search-button:hover {
+    background-color: #e6b200;
+  }
+  
+  .home p {
+    margin-top: 20px;
+  }
+  
+  .home a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .home a:hover {
+    text-decoration: underline;
+  }
+  
+  
+  .header ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .header ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+  
+  .header ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  

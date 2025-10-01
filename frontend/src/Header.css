@@ -1,0 +1,27 @@
+/* src/components/Header.css */
+.headr {
+    background-color: rgba(0, 0, 0, 0.859);
+    height: 35px;
+    text-align: center;
+  }
+  
+   .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .loggo img {
+    width: 80px;
+  }
+  
+  .title h1 {
+    font-size: 24px;
+    margin: 0;
+  }
+  
+  .subtitle p {
+    font-size: 14px;
+    margin: 0;
+  }
+   

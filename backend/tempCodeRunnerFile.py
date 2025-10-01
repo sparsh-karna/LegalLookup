@@ -1,0 +1,6 @@
+print(f"ID: {hit['_id']}")
+            id_list.append(hit['_id'])
+            print(f"Score: {hit['_score']}")
+            print(f"Title: {hit['_source'].get('title', 'N/A')}")
+            print(f"Path to PDF: {hit['_source'].get('path_to_pdf', 'N/A')}")
+            print("---")

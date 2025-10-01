@@ -1,0 +1,587 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background-color: black;
+}
+
+@font-face {
+  font-family: 'EFCO Brookshire';
+  src: url('./EFCO\ Brookshire\ Regular.ttf') format('truetype');
+}
+.app {
+  text-align: center;
+  /* background-image: url('./Screenshot_3-9-2024_20309_www.lumosity.com.jpeg'); */
+  background-size: contain;
+  background-position: center;
+  min-height: 100vh;
+  color: white;
+  background-color: #e9e1d0;
+}
+.home{
+  /* background-image: url('./Untitled\ desi.png'); */
+  background-position: center;
+  height: 450px;
+  /* align-items: center; */
+  margin-top: 120px;
+  /* padding-top: 120px; */
+  /* position: fixed;  */
+}
+.home input{
+  width: 720px;
+  padding: 10px;
+  margin-right: 100px;
+  margin-left: -480px;
+  margin-bottom: 20px;
+}
+.logo-img img{
+  height: 300px;
+  padding-top: 160px;
+  border-radius: 10px;
+  width: 550px;
+  margin-left: -190px;
+}
+.logo{
+  /* padding-right: 500px; */
+  /* padding-top: 100px; */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  /* padding: 20px; */
+  /* margin-top: 0; */
+   /* padding-top: -20px; */
+} 
+
+
+.lady-image {
+  position: absolute;
+  right: -10px;
+  bottom: 0;
+  padding-right: 180px;
+  height: 90vh; /* Adjust the height as needed */
+  /* width: 40%; */
+  opacity: 0.9; /* Slight opacity for blending effect */
+  z-index: 0;
+}
+/* .gap{
+  height: 500px;
+  width: 60%;
+  background-color: rgb(69, 40, 3);
+  margin-top: 300px;
+}
+.gap img{
+  height: 90% ;
+  padding-top: 10px;
+  width: 90%;
+} */
+.vision-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 200px;
+  background-color: #ebe4d2;
+}
+.ai-bot-container,.trust-container{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  /* margin-top: 200px; */
+  background-color: #ebe4d2;
+}
+.seamless-container,.save-container{
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  /* margin-top: 200px; */
+  background-color: #ebe4d2;
+}
+.ai-bot-img{
+  height: 500px;
+  align-items: left;
+  padding-top: 100px;
+}
+.trust-img{
+  height: 300px;
+}
+.vision-text , .seamless-text, .trust-text, .save-text{
+  width: 50%;
+  text-align: left;
+  color: #4f2c1d;
+  padding: 20px;
+}
+.save-img{
+  width:600px;
+  height:500px
+}
+.seamless-img{
+  height: 400px;
+  width:  500px;
+}
+.seamless-text h2 {
+  font-size: 64pt;
+  margin-bottom: 20px;
+  padding-left: -10px;
+  padding-right: 50px;
+  text-align: center;
+  color: #452803;
+  /* align-items: left; */
+}
+.trust-text {
+  width: 50%;
+  text-align: left;
+  color: #452803;
+  padding-right: 10px;
+}
+.trust-text p{
+  font-size: 24pt;
+  line-height: 1.6;
+  text-align: center;
+  font-family: 'Raleway';
+  color: #452803;
+}
+.trust-text h2{
+  font-size: 64pt;
+  line-height: 1.1;
+  text-align: center;
+  font-family: 'League Spartan';
+  color: #452803;
+}
+.save-text{
+  width: 50%;
+  text-align: left;
+  color: #452803;
+  padding: 20px;
+}
+.save-text p{
+  font-size: 24pt;
+  line-height: 1.6;
+  font-family: 'Raleway';
+  text-align: center;
+  color: #452803;
+}
+.save-text h2{
+  font-size: 64pt;
+  line-height: 1.1;
+  font-family: "League Spartan";
+  text-align: center;
+  color: #452803;
+}
+
+
+.seamless-text p {
+  font-size: 24pt;
+  line-height: 1.6;
+  font-family: 'Raleway';
+  color: #452803;
+  text-align: center;
+}
+.vision-text h2 {
+  font-size: 100pt;
+  margin-bottom: 20px;
+  padding-left: 170px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 700;
+  padding-top: -100px;
+  color: #452803;
+}
+
+.vision-text p {
+  font-size: 19.3pt;
+  line-height: 1.1;
+  font-family: 'Volkon';
+  text-align: center;
+  color: #452803;
+}
+.ai-text{
+  font-size: 19.3pt;
+  line-height: 1.1;
+  font-family: 'Volkon';
+  text-align: center;
+  width: 800px;
+  margin-left: 30px;
+}
+.ai-text h2{
+  font-size: 64pt;
+  font-family: 'League Spartan';
+  font-weight: 700;
+  color: #452803;
+}
+.ai-text p{
+  font-size: 24pt;
+  color: #4f2c1d;
+  font-family: 'Raleway';
+}
+
+.judge-image {
+  width: 40%;
+  padding: 20px;
+}
+.tailored-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1510px;
+  height: 390px;
+  background-position: center;
+  background-image: url('./tailored_just_for_you_ladyvid-ezgif.com-resize\ \(1\).gif');
+  padding: 40px 0;
+  margin-top: 50px;
+}
+
+.tailored-image {
+  width: 40%;
+  margin-right: 20px;
+}
+
+.tailored-text{
+  width: 60%;
+  height: 90%;
+  margin-right: 800px;
+  /* text-align: left; */
+  color: #4f2c1d;
+  background-color: #ebe4d2;
+  border-radius: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-left: 100px;
+}
+
+.tailored-text h2 {
+  font-size: 64pt;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: 'League Spartan';
+  color: #452803;
+}
+
+.tailored-text p {
+  font-size: 24px;
+  line-height: 1.6;
+  font-family: 'Raleway';
+  color: #452803;
+}
+.logo h1 {
+  font-size: 64pt;
+  color: rgb(69, 40, 3);
+  margin-left:0px ;
+  padding-right: 80px;
+  padding-left: 120px;
+  font-family: 'Alegreya SC', serif;
+  font-weight: 700;
+  padding-top: 100px;
+}
+.logo p{
+  color: rgb(69, 40, 3);
+  padding-right: 150px;
+  padding-left: -80px;
+  text-align: left;
+  margin-left: 0;
+  font-family: 'Times New Roman';
+  font-weight: 700;
+  font-size: 22pt;
+}
+.user-info{
+  display: flex;
+  padding-left: 600px;
+  /* align-items: center; */
+  /* gap: 10px;  */
+  z-index: 2; /* Ensures user info does not overlap links */
+}
+.user-info span{
+  color: #0e1b34;
+}
+.auth-buttons{
+  height: 100px;
+  width: 100%;
+  /* padding-right: 10px; */
+  /* padding-top: 15px; */
+  top:0px;
+  position:fixed;
+  z-index: 1;
+  background-color: #845836;
+  font-weight: 700;
+  font-size: 16pt;
+  padding-top: 19px;
+  padding-left: 50px;
+}
+.auth-buttons a {
+  padding-right: 20px;
+  display: inline-block;
+  text-decoration: none;
+  color: rgb(69, 40, 12);
+  font-weight: 700;
+  display: inline-block;
+  padding-top: 25px;
+  transition: color 0.3s ease; /* Add smooth transition for color change */
+}
+
+.button-right{
+  color: rgb(69, 40, 12);
+}
+.auth-buttons span{
+  padding-left: 100px;
+  padding-top: 40px;
+  color: rgb(69, 40, 12);
+  
+}
+.button-right{
+  margin-top: 15px;
+  padding:15px;
+  width: 150px;
+   border: 2px solid rgb(69, 40, 12); 
+   border-radius: 15px; 
+   text-decoration: none;
+  color: rgb(69, 40, 12);
+  display: inline-block;
+  background-color: rgb(132, 88, 54);
+  cursor: pointer;
+  margin-left: 10px; 
+  font-size: 15pt;
+}
+.auth-buttons a:hover,
+.auth-buttons a.active {
+  text-decoration: underline;
+  color: white;
+  background-color: rgb(132, 88, 54);
+}
+.auth-buttons a.active {
+  color: white;
+  background-color: rgb(132, 88, 54);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.button-right a:hover{
+    background-color: rgb(132, 88, 54);
+}
+
+.button-right{
+  padding-left: 10px;
+  
+}
+
+.search-container {
+  position: relative;
+  width: 800px; /* Adjust width as needed */
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.search-box {
+  width: 100%;
+  padding: 10px;
+  border: solid rgb(132, 88, 54);
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+.search-button {
+  position: absolute;
+  right: 320px; /* Position the button at the right end of the input */
+  top: 8%;
+  transform: translateY(-50%);
+  background-color: transparent;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  z-index: 100;
+  height: 20px;
+}
+.search-button img{
+  height: 30px;
+}
+
+.search-button:hover {
+  background-color: transparent;
+}
+
+.home p {
+  margin-top: 20px;
+}
+
+.home a {
+  color: #f9c200;
+  text-decoration: none;
+}
+
+.home a:hover {
+  text-decoration: underline;
+}
+
+
+.header ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.header ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+.header ul li a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+.search-results {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color:black;
+  background-color: #e9e1d0;
+}
+
+.search-results h1 {
+  font-size: 24px;
+  /* width: 100%; */
+  margin-bottom: 20px;
+  color: black;
+  padding-top: 40px;
+  background-color: #e9e1d0;
+}
+
+.content-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* .markdown-column, .lorem-column {
+  flex: 1;
+  padding: 10px;
+} */
+
+.markdown-column {
+  flex: 0 0 55%;
+  margin-right: 10px; /* Space between columns */
+  /* width:80%; */
+  text-align: left;
+  margin-left: 100px;
+  padding-left: 20px;
+  border-radius: 20px;
+  /* background-color: #a2bae6; */
+  margin-right: 33px;
+  
+}
+
+.lorem-column {
+  flex: 0 0 45%;
+  color: black;
+  /* margin-right: 100px; */
+  
+  /* background-color: #f9c200; */
+  /* Add any additional styling here if needed */
+}
+
+/* Optional: Adjust for smaller screens */
+@media (max-width: 768px) {
+  .content-container {
+    flex-direction: column;
+  }
+
+  .markdown-column, .lorem-column {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+}
+.subheadings-column {
+  padding: 20px;
+  margin-top: 50px;
+  background-color: #dbc7b9;
+  border-radius: 10px;
+  box-shadow: white;
+  /* color: black; */
+  /* z-index: 100; */
+  margin-right: 120px;
+  /* margin-left: 33px; */
+   /* padding-right: 200px; */
+}
+.subheadings-column h2{
+  color: black;
+}
+.subheading-item {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.subheading-link {
+  text-decoration: underline;
+  color: black;
+  
+  
+}
+
+.subheading-link h2 {
+  margin: 0;
+  text-align: left;
+}
+
+.subheading-item p {
+  margin: 5px 0 0;
+}
+.save-opt{
+  color: black;
+  font-weight: 700;
+  background-color: #dbc7b9;
+  cursor: pointer;
+  border: none;
+}
+.download-button, .view-more-button {
+  border: none;
+  display: inline-block;
+  padding: 5px 10px;
+  margin-top: 10px;
+  color: black;
+  background-color: #dbc7b9;
+  /* border-radius: 50pxpx; */
+  text-decoration: none;
+  /* border-radius: 5px; */
+  margin-right: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+/* TwoColumnLayout.css */
+/* TwoColumnLayout.css */
+.two-column-layout {
+  display: flex;
+  height: 100vh; /* Full height of the viewport */
+}
+
+.column {
+  flex: 1; /* Both columns take up equal width */
+  overflow-y: auto; /* Enable vertical scrolling */
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  /* overflow: hidden; */
+}
+.column::-webkit-scrollbar{
+  display: none;
+}
+.left-column {
+  background-color: #f9f9f9; /* Background for left column */
+  /* overflow: hidden; */
+}
+
+.right-column {
+  background-color: #f0f0f0; /* Background for right column */
+}
+
+/* Optional: Adjust the scrollable content height */
+.scrollable-content {
+  height: 100%; /* Ensure the content area takes full height */
+}

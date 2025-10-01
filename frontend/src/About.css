@@ -1,0 +1,53 @@
+/* src/ContactUs.css */
+.contact-us {
+    text-align: center;
+    background-color: #8b5c33;
+    color: white;
+    padding: 50px;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .contact-us h1 {
+    font-size: 100pt;
+    margin-bottom: 40px;
+    color: white;
+    text-align: center;
+  }
+  
+  .contact-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 240px;
+  }
+  
+  .contact-card {
+    background-color: #8b5c33;
+    border-radius: 10px;
+    padding: 20px;
+    width: 150px;
+    margin-left: 10px;
+    color: #333;
+  }
+  
+  .avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+  }
+  
+  .contact-card h3 {
+    margin: 10px 0;
+    font-size: 1.2rem;
+    color: white;
+  }
+  
+  .contact-card p {
+    font-size: 0.9rem;
+    /* word-wrap: break-word; */
+    text-align: left;
+    /* margin-right: 20px; */
+    color: white;
+  }
+  

@@ -1,0 +1,128 @@
+.archive {
+    background-color: #f5ebdb;
+    padding: 50px 20px;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .archive h1 {
+    font-size: 100pt;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #5a3d29;
+    letter-spacing: 0.05em;
+  }
+  
+  .archive-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .archive-card {
+    background-color: #f5ebdb;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s;
+    position: relative;
+  }
+  
+  .archive-card::after,
+  .archive-card::before {
+    content: '';
+    position: absolute;
+    background-color: #c59e81;
+  }
+  
+  .archive-card::after {
+    right: -10px;
+    top: 10%;
+    width: 2.5px;
+    height: 90%;
+    
+  }
+  
+  .archive-card::before {
+    bottom: -10px;
+    left: 10%;
+    width: 90%;
+    height: 2.5px;
+  }
+  
+  .archive-card:nth-child(3n)::after,
+  .archive-card:nth-last-child(-n+3)::before {
+    display: none;
+  }
+  
+  .archive-card:hover {
+    background-color: #f1e5d0;
+  }
+  
+  .archive-icon {
+    margin-right: 20px;
+  }
+  
+  .archive-icon img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .archive-card:hover .archive-icon img {
+    transform: rotate(360deg);
+  }
+  
+  .archive-content {
+    flex-grow: 1;
+  }
+  
+  .archive-card h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #5a3d29;
+  }
+  
+  .archive-card button {
+    background: none;
+    border: none;
+    color: #8b5e3c;
+    font-size: 1em;
+    cursor: pointer;
+    padding: 0;
+    text-align: left;
+    font-weight: bold;
+  }
+  
+  .archive-card button:hover {
+    color: #5a3d29;
+    text-decoration: underline;
+  }
+  
+  @media screen and (max-width: 1024px) {
+    .archive-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .archive-card:nth-child(2n)::after {
+      display: none;
+    }
+    
+    .archive-card:nth-last-child(-n+2)::before {
+      display: none;
+    }
+  }
+  
+  @media screen and (max-width: 768px) {
+    .archive-list {
+      grid-template-columns: 1fr;
+    }
+    
+    .archive-card::after,
+    .archive-card::before {
+      display: none;
+    }
+  }
